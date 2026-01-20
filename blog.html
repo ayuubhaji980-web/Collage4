@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Group Assignment</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+</head>
+
+<body> 
+  <section class="sub-header">
+    <nav>
+      <a href="index.html">
+        <img src="images/logo.png" alt="Logo" />
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <h1>our certificate &online programing</h1>
+  </section>
+  <!-- blog -->
+
+
+  <section class="blog_contact">
+    <div class="row">
+      <div class="blog_left">
+        <img src="images/certificate.jpg" alt="">
+        <h2>our certificate &online programin</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur culpa minus ipsam quae fugiat maxime
+          cupiditate repudiandae, adipisci odit cumque nam enim saepe similique corporis sequi, accusantium fugit
+         
+         oluptas amet facere quas omnis eius ad, voluptatibus iure culpa
+          veritatis delectus voluptates.</p>
+        <br>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum facere quo minima. Fugiat, dolor repellat nulla
+          voluptatem doloremque voluptates nihil cupiditate numquam! Voluptates laborum reiciendis odit, repellat porro
+          quibusdam omnis sint. Distinctio accusantium, ipsam quas ipsa reiciendis obcaecati omnis laborum nam cum
+        id officiis
+          ?</p>
+        <br>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga rem totam perferendis incidunt. Enim animi
+          corrupti sit debitis labore delectus unde cumque provident voluptate placeat, perspiciatis quibusdam eius odit
+          quas deserunt non fuga officiis architecto ipsam sapiente neque aliquid tempora at. Aspernatur, laboriosam.
+          edita velit accusantium eveniet autem natus blanditiis!</p>
+          <div class="comment_box">
+            <h3>leave a comment</h3>
+            <form class="comment_form">
+              <input type="text" placeholder="enter you name">
+              <input type="email" placeholder="enter you email">
+              <textarea rows="5" placeholder="enter you cmment"></textarea>
+              <button type="submit" class="hero-btn read btn"> post comment</button>
+            </form>
+          </div>
+      </div>
+
+      <div class="blog_right">
+      <h3>post categorise</h3>
+      <div>
+        <span>businsss analaytics</span>
+        <span>21</span>
+      </div>
+      <div>
+        <span>date secience</span>
+        <span>28</span>
+      </div>
+      <div>
+        <span>machine learning</span>
+        <span>21</span>
+      </div>
+      <div>
+        <span>computer secience</span>
+        <span>34</span>
+      </div>
+      <div>
+        <span>journalism</span>
+        <span>22</span>
+      </div>
+      <div>
+        <span>commerce</span>
+        <span>30</span>
+      </div>
+      </div>
+
+
+    </div>
+
+  </section>
+
+
+  <!-- Footer------>
+  <section class="footer">
+    <h4>course us</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      Pellentesque aliquet turpis nulla, eleifend faucibus
+      est<br>sollicitudin ut. Maecenas ut venenatis ex, et dapibus
+      purus.</p>
+    <div class="icons">
+      <i class="fa fa-facebook"></i>
+      <i class="fa fa-twitter"></i>
+      <i class="fa fa-instagram"></i>
+      <i class="fa fa-linkedin"></i>
+    </div>
+    <p>Made with <i class="fa fa-heart-o"></i> by Easy Tutorials</p>
+  </section>
+  <script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+      navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+      navLinks.style.right = "-200px";
+    }
+  </script>
+</body>
+
+</html>
